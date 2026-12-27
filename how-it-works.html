@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How It Works · Canlı Maç AI</title>
+  <meta name="description" content="Step-by-step guide to connecting your TikTok account via OAuth 2.0 PKCE and uploading 9:16 football highlight clips from Canlı Maç AI Desktop.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-brand" href="index.html">
+        <img src="assets/favicon.png" alt="Canlı Maç AI logo" width="32" height="32">
+        <span>Canlı Maç AI</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="how-it-works.html" aria-current="page">How It Works</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Service</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="page-head">
+      <h1>How Canlı Maç AI Works</h1>
+      <p class="lead">
+        A transparent four-step creator workflow from live match telemetry to authorized TikTok video upload.
+      </p>
+    </div>
+
+    <section aria-labelledby="workflow-steps">
+      <h2 id="workflow-steps">End-to-End Creator Workflow</h2>
+      <ol class="step-list">
+        <li class="step-item">
+          <h3>1. Connect Your TikTok Account via Login Kit (OAuth 2.0 + PKCE)</h3>
+          <p>
+            Inside the Canlı Maç AI Desktop Terminal (Social &amp; Broadcast tab), the creator clicks
+            <strong>Connect TikTok (OAuth2)</strong>. The application opens TikTok's official authorization
+            screen in the system browser using SHA-256 PKCE and CSRF state validation. After explicit consent,
+            TikTok returns the authorization code to the local loopback callback and securely stores the
+            encrypted-at-rest access and refresh tokens.
+          </p>
+        </li>
+        <li class="step-item">
+          <h3>2. Verify Account Identity</h3>
+          <p>
+            Using the <code>user.info.basic</code> permission, the creator can click <strong>Test TikTok API</strong>
+            at any time to verify the active connected account (display name / open ID) before generating or
+            uploading any content.
+          </p>
+        </li>
+        <li class="step-item">
+          <h3>3. Generate Original 9:16 3D Match Highlight Clips</h3>
+          <p>
+            The desktop studio records a 1080×1920 vertical segment of the live 3D tactical match visualization
+            paired with Turkish commentary and scoreboard overlays. Each clip is saved locally so the creator
+            can preview the MP4 and caption text.
+          </p>
+        </li>
+        <li class="step-item">
+          <h3>4. Upload to TikTok Inbox or Direct Post with Creator Controls</h3>
+          <p>
+            The creator chooses the publishing mode (<strong>Inbox Draft</strong> via <code>video.upload</code> or
+            <strong>Direct Post</strong> via <code>video.publish</code>) and explicit privacy level
+            (such as <code>SELF_ONLY</code> or <code>PUBLIC_TO_EVERYONE</code>). Clicking upload sends the MP4
+            via TikTok's official Content Posting API v2 and displays the returned <code>publish_id</code>
+            confirmation immediately in the desktop UI.
+          </p>
+        </li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="security-controls">
+      <h2 id="security-controls">Creator Control &amp; Security</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Masked Credentials</h3>
+          <p>
+            All API secrets, access tokens, and refresh tokens are masked in the desktop user interface
+            and automatically rotated when refreshed through TikTok's official token endpoint.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Revoke Anytime</h3>
+          <p>
+            Creators can revoke permissions at any moment in TikTok Account Settings (Security &amp; Permissions
+            → Manage app permissions) or clear credentials directly inside the desktop app.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>© 2026 Canlı Maç AI · Live Football Analytics &amp; 3D Broadcast Studio</span>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="features.html">Features</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
